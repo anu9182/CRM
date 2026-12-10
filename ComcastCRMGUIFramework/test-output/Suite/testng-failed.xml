@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name="Test(failed)">
+    <classes>
+      <class name="com.comcast.crm.orgtest.CreateOrgtest">
+        <methods>
+          <include name="configAC"/>
+          <include name="configAS"/>
+          <include name="CreateOrganizationWithIndustriesTest"/>
+          <include name="configBM"/>
+          <include name="configBC"/>
+          <include name="configBS"/>
+          <include name="CreateOrgWithPhno"/>
+          <include name="confireAM"/>
+          <include name="CreateOrgtest"/>
+        </methods>
+      </class> <!-- com.comcast.crm.orgtest.CreateOrgtest -->
+      <class name="com.comcast.crm.contacttest.CreatecontactTest">
+        <methods>
+          <include name="configAC"/>
+          <include name="configAS"/>
+          <include name="configBM"/>
+          <include name="configBC"/>
+          <include name="configBS"/>
+          <include name="CreateContactWithOrgTest"/>
+          <include name="confireAM"/>
+          <include name="CreateContactWithSupportDateTest"/>
+          <include name="createContactTest"/>
+        </methods>
+      </class> <!-- com.comcast.crm.contacttest.CreatecontactTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
